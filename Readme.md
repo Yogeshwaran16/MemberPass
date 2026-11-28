@@ -163,25 +163,25 @@ Create `.env` files in their respective folders with the following variable keys
 
 #### Backend (`backend/.env`)
 ```env
+
 PORT=5000
-MONGO_URI=<your-mongodb-connection-string>
-JWT_SECRET=<your-jwt-secret>
+MONGO_URI=mongodb+srv://santhisidhu2303_db_user:1234@cluster0.brnu1qg.mongodb.net/
+JWT_SECRET=replace_with_a_long_random_secret
 NODE_ENV=development
-FRONTEND_URL=http://localhost:5173
 
-# Razorpay Test Credentials
-RAZORPAY_KEY_ID=<your-razorpay-key-id>
-RAZORPAY_KEY_SECRET=<your-razorpay-key-secret>
-RAZORPAY_WEBHOOK_SECRET=<your-webhook-secret>
+RAZORPAY_KEY_ID=rzp_test_TzHrcNgrnxRfSr
+RAZORPAY_KEY_SECRET=0b21dzvqnAp76UqOXxbWwsai
+FRONTEND_URL=https://member-pass-one.vercel.app/
 
-# Email Notification Settings (Optional for local testing)
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
 SMTP_SECURE=false
-SMTP_USER=<your-smtp-email>
-SMTP_PASS=<your-smtp-app-password>
-EMAIL_FROM="MemberPass <noreply@memberpass.com>"
-REMINDER_TEST_EMAIL=<your-test-email>
+SMTP_USER=syogeshwaran168@gmail.com
+SMTP_PASS=alzj hqyf qytx kucq
+EMAIL_FROM=MemberPass Test <syogeshwaran168@gmail.com>
+REMINDER_TEST_EMAIL=syogeshwaran168@gmail.com
+
+RAZORPAY_WEBHOOK_SECRET=MemberPass_Webhook_Test_2026_Secure_9xK7pL2mQ8vR
 
 # Optional AI Service URL
 AI_SERVICE_URL=http://127.0.0.1:8000
